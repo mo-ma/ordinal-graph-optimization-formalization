@@ -1,0 +1,3 @@
+# Keep sources and proof data identical across operating systems.
+* text=auto eol=lf
+max-cut/data/** -text -diff
