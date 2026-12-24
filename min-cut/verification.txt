@@ -1,0 +1,16 @@
+Ordinal voting verification
+Lean 4.19.0 (6caaee842e94, x86_64-w64-windows-gnu)
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source SHA-256  e7e0fb7617dc299a1b0e6544942d58f5a071a6e36b01540f168fcced82662fc1  OrdinalVoting.lean
+
+Command
+lake env lean -DwarningAsError=true OrdinalVoting.lean
+
+Exit code 0
+
+Lean output
+'OrdinalVote.no_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinalVote.weighted_lottery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinalVote.zero_decisive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinalVote.peer_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinalVote.metric_min_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

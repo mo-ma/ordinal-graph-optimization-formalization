@@ -1,0 +1,12 @@
+name = "ordinal_max_cut_verified"
+version = "1.0.0"
+defaultTargets = ["OrdinalMaxCut"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+
+[[lean_lib]]
+name = "OrdinalMaxCut"
+roots = ["Machine65", "OrdinalMaxCut", "Verifier65", "Band00", "Band01", "Band02", "Band03", "Band04", "Band05", "Band06", "Band07", "Band08", "Band09", "Band10", "Band11", "Band12", "Band13", "Band14", "Band15", "Band16", "Band17", "VerifiedMaxCut"]

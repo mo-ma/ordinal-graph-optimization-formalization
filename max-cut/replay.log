@@ -1,0 +1,35 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+PASS Machine65 2.61 s
+'OrdinalMaxCut.maxcut_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinalMaxCut.rule65_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinalMaxCut.small_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinalMaxCut.Blocks.upper65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinalMaxCut.proper_upper65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinalMaxCut.proper_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS OrdinalMaxCut 17.6 s
+PASS Verifier65 20.36 s
+PASS Band13 39.79 s
+PASS Band12 49.73 s
+PASS Band15 58.97 s
+PASS Band07 38.34 s
+PASS Band16 85.26 s
+PASS Band14 38.37 s
+PASS Band06 34.53 s
+PASS Band17 101.5 s
+PASS Band09 22.83 s
+PASS Band08 27.44 s
+PASS Band11 34.6 s
+PASS Band10 21.3 s
+PASS Band05 16.98 s
+PASS Band02 10.42 s
+PASS Band03 10.66 s
+PASS Band04 13.05 s
+PASS Band01 9.33 s
+PASS Band00 8.38 s
+'OrdinalMaxCut.Blocks.accepted65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinalMaxCut.Blocks.certificate65' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'OrdinalMaxCut.maxcut65' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'OrdinalMaxCut.maxcut_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinalMaxCut.proper_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS VerifiedMaxCut 8.68 s
+All Lean modules passed in 178.13 seconds.
